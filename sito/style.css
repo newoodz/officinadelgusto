@@ -1,0 +1,124 @@
+
+:root {
+    --primary-orange: #f39c12; 
+    --black: #000000;         
+    --dark-grey: #1a1a1a;     
+    --white: #ffffff;         
+    --light-grey: #f4f4f4;    
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--black);
+}
+
+nav .logo span { color: var(--primary-orange); }
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { text-decoration: none; color: var(--black); font-weight: 600; transition: 0.3s; }
+nav ul li a:hover { color: var(--primary-orange); }
+
+
+.hero {
+    min-height: 90vh; 
+    background-color: var(--black); 
+    color: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 10%;
+}
+
+.hero-content { max-width: 800px; }
+
+.anniversary-logo {
+    max-width: 250px; 
+    height: auto;
+    margin-bottom: 30px;
+    filter: drop-shadow(0 0 10px rgba(243, 156, 18, 0.3)); 
+}
+
+.hero h1 { font-size: 3rem; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; }
+.hero p { font-size: 1.3rem; margin-bottom: 35px; opacity: 0.9; }
+
+.btn {
+    padding: 15px 35px;
+    background: var(--primary-orange);
+    color: var(--black);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:hover { background: var(--white); color: var(--black); }
+
+.section { padding: 80px 10%; }
+.container { max-width: 1200px; margin: 0 auto; text-align: center; }
+.title { font-size: 2.5rem; margin-bottom: 50px; color: var(--black); border-bottom: 3px solid var(--primary-orange); display: inline-block; padding-bottom: 10px; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.item {
+    background: var(--light-grey);
+    padding: 40px;
+    border-radius: 10px;
+    border-bottom: 5px solid transparent;
+    transition: 0.3s;
+}
+
+.item:hover { transform: translateY(-5px); border-bottom: 5px solid var(--primary-orange); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.icon { font-size: 3rem; margin-bottom: 20px; }
+
+/* --- Sezione Regali (Sfondo Arancione) --- */
+.gift-section {
+    background-color: var(--primary-orange);
+    color: var(--black);
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.gift-section h2 { font-weight: 700; font-size: 2.2rem; }
+
+.contact { padding: 80px 10%; background: var(--black); color: var(--white); }
+.contact .title { color: var(--white); }
+.contact-card { font-size: 1.2rem; max-width: 700px; margin: 0 auto; background: var(--dark-grey); padding: 40px; border-radius: 10px; }
+.contact-card strong { color: var(--primary-orange); }
+
+.hours { margin-top: 30px; padding: 20px; border: 2px solid var(--primary-orange); display: inline-block; }
+.hours h3 { color: var(--primary-orange); margin-bottom: 10px; }
+
+/* --- Footer --- */
+footer { background: var(--dark-grey); color: var(--white); text-align: center; padding: 30px; border-top: 1px solid rgba(255,255,255,0.1); }
